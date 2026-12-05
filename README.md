@@ -13,7 +13,6 @@
 * [Pull request](https://github.com/avhz/RustQuant/pull/302): Implement Lagrange Polynomial interpolation
 
 ## Personal Projects:
-* [blackdash.io](https://blackdash.io): Interactive web app for evaluating and analysing Options
 * [gerk](https://pypi.org/project/gerk/): Python package to create and use customised forms of the Runge-Kutta method
 
 <!---
